@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Decryption Result</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #ff9966, #ff5e62);
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+
+```
+    .box {
+        background: rgba(0,0,0,0.2);
+        padding: 30px;
+        border-radius: 15px;
+        display: inline-block;
+        width: 400px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    h2 {
+        margin-bottom: 20px;
+    }
+
+    pre {
+        background: white;
+        color: black;
+        padding: 15px;
+        border-radius: 10px;
+        text-align: left;
+        max-height: 200px;
+        overflow-y: auto;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+    }
+
+    .note {
+        font-size: 12px;
+        margin-top: 10px;
+        opacity: 0.8;
+    }
+
+    a button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        border: none;
+        background: white;
+        color: black;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    a button:hover {
+        background: #ddd;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+```
+<div class="box">
+    <h2>🔓 Decrypted File Content</h2>
+
+    <pre>
+```
+
+{{ content if content else "No content available or file is binary" }} </pre>
+
+```
+    <p class="note">
+        *Only text files display properly. Binary files may not be readable.
+    </p>
+
+    <a href="/">
+        <button>⬅ Back to Home</button>
+    </a>
+</div>
+```
+
+</body>
+</html>

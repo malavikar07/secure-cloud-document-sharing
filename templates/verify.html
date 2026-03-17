@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Verify Integrity</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #11998e, #38ef7d);
+            text-align: center;
+            color: white;
+            margin-top: 100px;
+        }
+        .box {
+            background: rgba(0,0,0,0.2);
+            padding: 30px;
+            border-radius: 15px;
+            display: inline-block;
+        }
+        h2 {
+            margin-bottom: 20px;
+        }
+        .success {
+            color: #00ffcc;
+            font-weight: bold;
+        }
+        .fail {
+            color: #ff4b5c;
+            font-weight: bold;
+        }
+        a button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            background: white;
+            color: black;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+```
+<div class="box">
+    <h2>🔍 File Integrity Check</h2>
+
+    <p class="{{ status }}">
+        {{ message }}
+    </p>
+
+    <p><strong>Original Hash:</strong> {{ original_hash }}</p>
+    <p><strong>New Hash:</strong> {{ new_hash }}</p>
+
+    <a href="/">
+        <button>⬅ Back</button>
+    </a>
+</div>
+```
+
+</body>
+</html>
